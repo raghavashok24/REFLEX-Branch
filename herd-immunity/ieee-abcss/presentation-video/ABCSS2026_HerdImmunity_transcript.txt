@@ -1,0 +1,22 @@
+Herd Immunity and Learning Externalities in Markets of Shared Foundation Models
+Speaker: Vignesh Nagarajan
+
+Hi everyone! This is Herd Immunity and Learning Externalities in Markets of Shared Foundation Models, by Vignesh Nagarajan at Texas A&M and Shriraghav Ashok at UC Berkeley.
+
+Let's start with a puzzle. Picture fifty dealers quoting the same bonds. Each one retrains its pricing model on the order flow it just saw. Test any one of them on its own history, and it's stable. But put all fifty in one market, and the market can diverge. Why? Because the flow each dealer sees depends on how the other forty-nine priced. Every retraining changes what everyone else learns from next, and nobody accounts for it. That's a learning externality. And it gets worse when everyone fine-tunes the same foundation model.
+
+Today's tools look at one model at a time. Performative prediction says a single learner converges when its performative modulus, m-one, is below one. Monoculture research shows shared models can hurt welfare, but only for a market at rest. Neither gives a stability boundary for the market itself, so a supervisor has nothing market-level to measure.
+
+Here's the main result. Each firm's model pushes the market in some direction. Collect the correlations between those directions in an alignment matrix, R. Then the market's feedback reproduction number is m-N equals N-effective times m-one, and the market is stable exactly when m-N is below one. N-effective depends on the top eigenvalue of R, so it counts independent models, not firms. At full spillover, fifty firms on one vendor's model behave like one learner fifty times larger. Take twenty firms with identical individual parameters. With unrelated directions, m-N is zero point one five, and the market converges. As a monoculture, it's two point four three, and it diverges.
+
+This matters for regulators. Fifty equal-sized firms have the lowest possible Herfindahl index. They look perfectly competitive, but if they all fine-tune one model, they're a monoculture. Average-similarity indices fail too. Take ten firms: three tightly aligned, the rest independent. The true m-N is one point three, unstable, while the mean-based index says zero point seven four, safe. And that error only runs one way: it can miss risk, but never overstate it.
+
+So what can we do? The first remedy is correction: a feedback-aware update that accounts for a firm's own influence on the data. It works exactly like vaccination. The share of firms that must correct is one minus one over m-N, divided by the efficacy, e. That's the textbook coverage formula for an imperfect vaccine, with m-N as R-naught. And like a weak vaccine, there's a critical efficacy: below it, no amount of coverage stabilizes the market. An honest note: our first derivation assumed perfect correction, and that shortcut called eleven point eight percent of unstable configurations stable. The exact result fixes that.
+
+Correction and model diversity also substitute for each other. With twenty firms, a monoculture needs twelve corrected firms. At a shared-model fraction of one half, it needs five. At zero point two, none. Both are public goods, so the market undersupplies both.
+
+Two more levers. First, cadence: retrain in smaller steps. That helps, but only below a critical crowding level. Past it, no step budget is small enough. Second, a Pigouvian fee on aggressive adaptation. Without it, every market of two or more firms over-adapts. And the right fee blows up like one over one minus m-N, squared, near the edge. So a fee set when things looked calm will be far too low exactly when it matters.
+
+We're explicit about the kind of evidence. One check is measured: rerunning our order-flow market simulator reproduces its published amplification, one point seven four and three point one six times, to every reported digit. Every other check is a dry run, confirming a formula against the model it came from. All five hundred forty-two numerical certificates pass. The big open step is measuring the key eigenvalue on real deployed models.
+
+The takeaway: testing one model at a time cannot certify a market of models. What decides stability is where the models come from. We give supervisors one market-level number, three instruments that act on it, and a way to read it from public prices. Code, proofs, and certificates are on GitHub. Thank you!
