@@ -3,9 +3,10 @@
 | | |
 | --- | --- |
 | **Venue** | [ABCSS 2026](https://css-japan.com/abcss2026/), a workshop at IEEE BigData 2026 (Dec 14 to 17, Phoenix) |
-| **Status** | Accepted Nov 2, 2026, paper ID S07214. Camera-ready and author registration due Nov 26, presentation video due Dec 1 |
+| **Status** | Accepted Nov 2, 2026, paper ID S07214. Presentation video submitted Nov 29 |
 | **Submitted paper** | [`ieee-abcss/submission/abcss2026-herd-immunity.pdf`](ieee-abcss/submission/abcss2026-herd-immunity.pdf), 7 pages, IEEE two-column |
 | **Camera-ready** | [`Herd Immunity - ABCSS 2026 revised paper.pdf`](<ieee-abcss/Herd Immunity Paper - ABCSS 2026 camera-ready/Herd Immunity - ABCSS 2026 revised paper.pdf>), 8 pages, PDF 1.4. Run it through IEEE PDF eXpress (conference ID 70701X) and upload the file that comes back |
+| **Video** | [`ABCSS2026_HerdImmunity_Nagarajan.mp4`](ieee-abcss/presentation-video/ABCSS2026_HerdImmunity_Nagarajan.mp4), about 5 minutes, with [captions](ieee-abcss/presentation-video/ABCSS2026_HerdImmunity_transcript.srt) and a [transcript](ieee-abcss/presentation-video/ABCSS2026_HerdImmunity_transcript.txt) |
 | **Base paper** | REFLEX, [arXiv:2608.16155](https://arxiv.org/abs/2608.16155) |
 
 ## Thesis
@@ -29,6 +30,7 @@ All four rest on one substitution, `m_N = N_eff * m_1`.
 | --- | --- |
 | [`ieee-abcss/`](ieee-abcss/) | The paper: LaTeX source in `paper/`, the upload package in `submission/` and the build script |
 | [`ieee-abcss/Herd Immunity Paper - ABCSS 2026 camera-ready/`](<ieee-abcss/Herd Immunity Paper - ABCSS 2026 camera-ready/>) | The camera-ready: source, the built PDF, the Overleaf zip, the compliance check and the three review reports |
+| [`ieee-abcss/presentation-video/`](ieee-abcss/presentation-video/) | The presentation video as submitted to IEEE, its caption file (`.srt`) and plain-text transcript, and the narration voice options (`voice_options.mp3`) |
 | [`math/`](math/) | Notation, standing assumptions, one note per theorem and the complete proofs under `derivations/` |
 | [`ml-contributions/`](ml-contributions/) | The theory module, the response environment, the experiment harness and the certificates |
 | [`literature/`](literature/) | The literature review |

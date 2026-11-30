@@ -2,9 +2,8 @@
 
 | | |
 | --- | --- |
-| **Venue** | [TMLR](https://jmlr.org/tmlr/) |
-| **Status** | Superseded before submission by the lending paper in [`../../tmlr-submission/`](../../tmlr-submission/), which went to TMLR on November 19, 2026. Kept as a record and not maintained |
-| **Paper** | [`certified-safe-improvement.pdf`](certified-safe-improvement.pdf), the final manuscript in the TMLR template |
+| **Status** | Superseded before release by the lending white paper in [`../../lending-white-paper/`](../../lending-white-paper/). Kept as a record and not maintained |
+| **Paper** | [`certified-safe-improvement.pdf`](certified-safe-improvement.pdf), the final manuscript |
 | **Base paper** | REFLEX, [arXiv:2608.16155](https://arxiv.org/abs/2608.16155) |
 
 ## Thesis

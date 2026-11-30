@@ -3,11 +3,9 @@
 | | |
 | --- | --- |
 | **Authors** | Shriraghav Ashok, Vignesh Nagarajan |
-| **Venue** | [TMLR](https://jmlr.org/tmlr/), regular submission (submission 14693) |
-| **Status** | Submitted November 19, 2026. Under double-blind review |
-| **OpenReview** | [7KhnbCrUhb](https://openreview.net/forum?id=7KhnbCrUhb) |
-| **Paper** | [`certified-rate-changes-tmlr.pdf`](certified-rate-changes-tmlr.pdf), the submitted anonymized PDF |
-| **Supplement** | [`supplementary-material.zip`](supplementary-material.zip), the exact archive uploaded to OpenReview |
+| **Type** | White paper, November 2026 |
+| **Paper** | [`certified-rate-changes.pdf`](certified-rate-changes.pdf) |
+| **Supplement** | [`supplementary-material.zip`](supplementary-material.zip), the code, proofs and full simulation results behind every table |
 | **Base paper** | REFLEX, [arXiv:2608.16155](https://arxiv.org/abs/2608.16155) |
 
 ## Thesis
@@ -36,16 +34,16 @@ The results, including the confidence events and the main guarantee, are proved 
 | [`data/derived/`](data/derived/) | Outputs of the HMDA analyses. No loan-level records |
 | [`results/`](results/) | Check logs and a subset of the simulation results |
 
-This folder mirrors the submitted supplement except for the large simulation results. `results/main.json` (64,800 runs, 46 MB) and most of the `robust_*`, `design_*` and `safe_*` files are only in [`supplementary-material.zip`](supplementary-material.zip). Unzip it to run `check_supplement.py` or rebuild every table. The LaTeX source of the paper is not in the repo.
+This folder mirrors the supplement except for the large simulation results. `results/main.json` (64,800 runs, 46 MB) and most of the `robust_*`, `design_*` and `safe_*` files are only in [`supplementary-material.zip`](supplementary-material.zip). Unzip it to run `check_supplement.py` or rebuild every table. The LaTeX source of the paper is not in the repo.
 
 ## Verify
 
 ```bash
-cd tmlr-submission/code && python verification/verify_math.py
+cd lending-white-paper/code && python verification/verify_math.py
 ```
 
 ```bash
-cd tmlr-submission/lean && lake exe cache get && lake build CreditCert
+cd lending-white-paper/lean && lake exe cache get && lake build CreditCert
 ```
 
 The first runs the 32 numerical checks of the paper's statements (numpy). The second builds the 123 Lean theorems; `code/verification/lean_axioms.py` does the same and prints the axioms of every theorem to `results/lean_axioms.log`.
@@ -127,4 +125,4 @@ The simulations are deterministic given their seeds, so these commands reproduce
 
 ## Earlier versions
 
-This paper replaces *Certified Safe Improvement of Self-Confirming Dealer Quotes*, which was prepared for TMLR but not submitted, and the certified-exploration drafts before it. All of them are in [`../archive/`](../archive/).
+This paper replaces *Certified Safe Improvement of Self-Confirming Dealer Quotes*, which was never released, and the certified-exploration drafts before it. All of them are in [`../archive/`](../archive/).
